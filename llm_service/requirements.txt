@@ -1,0 +1,5 @@
+psycopg2-binary==2.9.9
+httpx==0.25.2
+python-dotenv==1.0.0
+neo4j==5.14.1
+
